@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#eaf4ff">
+<title>겨울 생활 꿀템 추천기 — 1분이면 딱 맞는 겨울템</title>
+<meta name="description" content="사무실 건조함, 자취방 한파, 피부 당김, 니트 보풀, 출퇴근 손시림까지. 두 가지만 고르면 지금 상황에 딱 맞는 겨울 생활 꿀템을 골라 드려요.">
+<meta property="og:title" content="겨울 생활 꿀템 추천기 — 1분이면 딱 맞는 겨울템">
+<meta property="og:description" content="두 가지만 고르면 지금 상황에 맞는 겨울 생활템을 찾아 드려요. 사무실 건조·자취방 한파·피부 보습·니트 관리·손 시림.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23eaf4ff'/%3E%3Cg stroke='%233b8ed6' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M16 6v20M7 11l18 10M25 11 7 21'/%3E%3C/g%3E%3C/svg%3E">
+<style>
+  :root{
+    --ice:#eaf4ff;
+    --ice-2:#d7e9fb;
+    --ink:#15314f;
+    --ink-soft:#4a6585;
+    --muted:#7d92aa;
+    --line:#dce8f5;
+    --white:#ffffff;
+    --accent:#ff7a59;
+    --accent-dark:#ef5f3c;
+    --mint:#2fbfa0;
+    --gold:#f7b955;
+    --shadow:0 10px 30px -14px rgba(26,67,109,.28);
+    --shadow-sm:0 4px 14px -8px rgba(26,67,109,.30);
+    --radius:22px;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    font-family:"Apple SD Gothic Neo","Pretendard",-apple-system,BlinkMacSystemFont,"Malgun Gothic","Noto Sans KR","Segoe UI",sans-serif;
+    color:var(--ink);
+    background:
+      radial-gradient(1200px 420px at 50% -180px, #ffffff 0%, rgba(255,255,255,0) 70%),
+      linear-gradient(180deg,#f8fcff 0%, var(--ice) 42%, #f4faff 100%);
+    background-attachment:fixed;
+    line-height:1.55;
+    overflow-x:hidden;
+    word-break:keep-all;
+  }
+  .wrap{width:100%;max-width:560px;margin:0 auto;padding:0 18px 40px}
+
+  /* ---------- header ---------- */
+  .top{padding:26px 0 6px;text-align:center;position:relative}
+  .snow{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+  .snow span{position:absolute;top:-10px;width:6px;height:6px;border-radius:50%;background:#bfdcf7;opacity:.55;animation:fall linear infinite}
+  @keyframes fall{
+    0%{transform:translate3d(0,-20px,0)}
+    100%{transform:translate3d(10px,120px,0)}
+  }
+  .brand{
+    position:relative;z-index:1;display:inline-flex;align-items:center;gap:7px;
+    background:#fff;border:1px solid var(--line);color:var(--ink-soft);
+    font-size:12px;font-weight:700;letter-spacing:.02em;
+    padding:7px 13px;border-radius:999px;box-shadow:var(--shadow-sm)
+  }
+  .brand svg{width:15px;height:15px;color:#5fa8e8;flex:0 0 auto}
+  h1{
+    position:relative;z-index:1;
+    font-size:29px;line-height:1.32;letter-spacing:-.025em;font-weight:800;
+    margin:16px 0 8px;color:var(--ink)
+  }
+  h1 em{font-style:normal;color:var(--accent-dark)}
+  .sub{position:relative;z-index:1;margin:0 auto;max-width:330px;font-size:14px;color:var(--ink-soft)}
+
+  /* ---------- disclosure ---------- */
+  .disc{
+    display:flex;gap:9px;align-items:flex-start;
+    margin:18px 0 0;padding:12px 14px;
+    background:linear-gradient(180deg,#fff8ec,#fff4e0);
+    border:1px solid #f6dfb4;border-radius:14px;
+    font-size:11.5px;line-height:1.5;color:#8a6320;font-weight:600;
+    box-shadow:0 2px 8px -6px rgba(180,130,40,.5)
+  }
+  .disc svg{width:15px;height:15px;flex:0 0 auto;margin-top:1px;color:#d99a2b}
+  .disc strong{color:#7a5312}
+
+  /* ---------- quiz ---------- */
+  .quiz{
+    position:relative;
+    margin-top:16px;padding:20px 18px 18px;
+    background:rgba(255,255,255,.86);
+    backdrop-filter:blur(8px);
+    border:1px solid #ffffff;
+    border-radius:var(--radius);
+    box-shadow:var(--shadow)
+  }
+  .quiz-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:4px}
+  .step-label{font-size:11.5px;font-weight:800;color:#5f9ed6;letter-spacing:.06em}
+  .step-num{font-size:11.5px;font-weight:700;color:var(--muted)}
+  .bar{height:5px;border-radius:99px;background:var(--ice-2);overflow:hidden;margin:9px 0 17px}
+  .bar i{display:block;height:100%;width:50%;border-radius:99px;background:linear-gradient(90deg,#7cc4f5,#4a9ee6);transition:width .35s cubic-bezier(.4,0,.2,1)}
+  .q{font-size:19px;font-weight:800;letter-spacing:-.02em;margin:0 0 4px;line-height:1.4}
+  .q-hint{margin:0 0 14px;font-size:12.5px;color:var(--muted)}
+  .opts{display:flex;flex-direction:column;gap:9px}
+  .opt{
+    display:flex;align-items:center;gap:11px;width:100%;text-align:left;
+    padding:14px 15px;border-radius:16px;cursor:pointer;
+    background:#fff;border:1.5px solid var(--line);
+    font-family:inherit;font-size:14.5px;font-weight:700;color:var(--ink);
+    transition:transform .14s ease,border-color .14s ease,box-shadow .14s ease,background .14s ease;
+    box-shadow:0 1px 0 rgba(21,49,79,.03)
+  }
+  .opt:hover{border-color:#a9d2f3;box-shadow:0 6px 18px -12px rgba(26,67,109,.6)}
+  .opt:active{transform:scale(.985)}
+  .opt:focus-visible{outline:3px solid #9ecdf3;outline-offset:2px}
+  .opt .oi{
+    width:34px;height:34px;flex:0 0 auto;border-radius:11px;
+    display:grid;place-items:center;background:var(--ice);color:#3b8ed6
+  }
+  .opt .oi svg{width:19px;height:19px}
+  .opt .ot{flex:1;min-width:0}
+  .opt .ot small{display:block;font-weight:600;font-size:11.5px;color:var(--muted);margin-top:1px}
+  .opt .arrow{color:#b9cfe4;flex:0 0 auto;font-size:15px;font-weight:800}
+  .back{
+    margin-top:12px;background:none;border:0;color:var(--muted);
+    font-family:inherit;font-size:12.5px;font-weight:700;cursor:pointer;padding:6px 2px
+  }
+  .back:hover{color:var(--ink-soft)}
+
+  /* ---------- result ---------- */
+  .result{display:none}
+  .result.on{display:block;animation:pop .4s cubic-bezier(.2,.8,.2,1)}
+  @keyframes pop{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+  .verdict{
+    display:flex;align-items:center;gap:8px;flex-wrap:wrap;
+    font-size:12px;font-weight:800;color:#1f7a67;
+    background:#e8faf5;border:1px solid #bfeee2;border-radius:999px;
+    padding:7px 12px;margin:2px 0 14px;width:fit-content;max-width:100%
+  }
+  .verdict svg{width:14px;height:14px;flex:0 0 auto}
+  .rec-label{font-size:11.5px;font-weight:800;letter-spacing:.06em;color:var(--muted);margin:16px 0 8px}
+  .rec-label:first-of-type{margin-top:4px}
+
+  .card{
+    background:#fff;border:1px solid #eaf2fa;border-radius:20px;
+    padding:16px;margin-bottom:12px;box-shadow:var(--shadow-sm);
+    position:relative;overflow:hidden
+  }
+  .card::after{
+    content:"";position:absolute;right:-40px;top:-40px;width:120px;height:120px;border-radius:50%;
+    background:radial-gradient(circle,rgba(214,235,252,.75),rgba(214,235,252,0) 70%);
+    pointer-events:none
+  }
+  .card-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+  .card-ico{
+    width:52px;height:52px;border-radius:16px;flex:0 0 auto;
+    display:grid;place-items:center;
+    background:linear-gradient(150deg,#eef7ff,#dbeeff);color:#3b8ed6;
+    border:1px solid #e2f0fd
+  }
+  .card-ico svg{width:28px;height:28px}
+  .card-tag{
+    font-size:11px;font-weight:800;color:#3275a8;background:#eaf5ff;
+    border:1px solid #d3e9fb;border-radius:999px;padding:5px 10px;white-space:nowrap
+  }
+  .card h3{font-size:15.5px;line-height:1.4;letter-spacing:-.01em;margin:0 0 3px;font-weight:800}
+  .card .vari{font-size:12px;color:var(--muted);margin:0 0 11px;font-weight:600}
+  .price{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin-bottom:3px}
+  .price b{font-size:20px;font-weight:800;letter-spacing:-.03em;color:var(--accent-dark)}
+  .price .rate{font-size:11.5px;font-weight:700;color:#2f7a63;background:#eaf9f3;border-radius:6px;padding:2px 6px}
+  .price-note{font-size:11px;color:var(--muted);margin:0 0 10px;line-height:1.45}
+  .stars{display:flex;align-items:center;gap:5px;font-size:11.5px;color:#8c7a2f;font-weight:700;margin-bottom:11px}
+  .stars svg{width:12px;height:12px;color:var(--gold)}
+  .pros{list-style:none;padding:0;margin:0 0 13px;display:flex;flex-direction:column;gap:6px}
+  .pros li{position:relative;padding-left:19px;font-size:12.8px;color:var(--ink-soft);line-height:1.5}
+  .pros li::before{
+    content:"";position:absolute;left:4px;top:7px;width:6px;height:6px;border-radius:50%;
+    background:linear-gradient(135deg,#7cc4f5,#3b8ed6)
+  }
+  .cta{
+    display:flex;align-items:center;justify-content:center;gap:7px;
+    width:100%;padding:14px 16px;border-radius:14px;
+    background:linear-gradient(135deg,#ff8a5f,#f2622f);
+    color:#fff;text-decoration:none;font-weight:800;font-size:14.5px;letter-spacing:-.01em;
+    box-shadow:0 10px 22px -12px rgba(240,90,40,.95);
+    transition:transform .14s ease,box-shadow .14s ease
+  }
+  .cta:hover{transform:translateY(-1px);box-shadow:0 14px 26px -12px rgba(240,90,40,.95)}
+  .cta:active{transform:translateY(0) scale(.99)}
+  .cta:focus-visible{outline:3px solid #ffd0bf;outline-offset:2px}
+  .cta svg{width:15px;height:15px}
+  .mini-note{font-size:10.5px;color:#a7b8c9;text-align:center;margin:8px 0 0}
+
+  .actions{display:flex;gap:9px;margin-top:6px}
+  .btn-ghost{
+    flex:1;padding:12px;border-radius:13px;border:1.5px solid var(--line);
+    background:#fff;color:var(--ink-soft);font-family:inherit;font-size:13px;font-weight:800;cursor:pointer;
+    transition:border-color .14s ease,color .14s ease
+  }
+  .btn-ghost:hover{border-color:#a9d2f3;color:var(--ink)}
+  .btn-ghost:focus-visible{outline:3px solid #9ecdf3;outline-offset:2px}
+
+  /* ---------- all items ---------- */
+  .section{margin-top:30px}
+  .sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;margin-bottom:12px}
+  .sec-head h2{font-size:17px;font-weight:800;letter-spacing:-.02em;margin:0}
+  .sec-head span{font-size:11.5px;color:var(--muted);font-weight:700}
+  .chips{display:flex;gap:7px;overflow-x:auto;padding:2px 2px 8px;scrollbar-width:none;-ms-overflow-style:none}
+  .chips::-webkit-scrollbar{display:none}
+  .chip{
+    flex:0 0 auto;padding:8px 13px;border-radius:999px;border:1.5px solid var(--line);
+    background:#fff;color:var(--ink-soft);font-family:inherit;font-size:12.5px;font-weight:700;cursor:pointer;
+    transition:all .14s ease
+  }
+  .chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+  .chip:focus-visible{outline:3px solid #9ecdf3;outline-offset:2px}
+  .grid{display:flex;flex-direction:column;gap:10px}
+
+  /* ---------- footer ---------- */
+  .foot{margin-top:26px;padding-top:18px;border-top:1px dashed #cfe1f2}
+  .foot .disc{margin:0 0 12px}
+  .fine{font-size:11px;color:#93a9bf;line-height:1.6;margin:0}
+  .fine b{color:#7d92aa}
+
+  .sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+  @media (min-width:600px){
+    h1{font-size:34px}
+    .sub{font-size:15px;max-width:390px}
+    .quiz{padding:24px 22px 22px}
+    .q{font-size:21px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none !important;transition:none !important}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <div class="snow" aria-hidden="true">
+      <span style="left:8%;animation-duration:9s;animation-delay:0s"></span>
+      <span style="left:22%;animation-duration:12s;animation-delay:2s;width:4px;height:4px"></span>
+      <span style="left:41%;animation-duration:10s;animation-delay:4s"></span>
+      <span style="left:63%;animation-duration:13s;animation-delay:1s;width:5px;height:5px"></span>
+      <span style="left:78%;animation-duration:11s;animation-delay:3s"></span>
+      <span style="left:92%;animation-duration:14s;animation-delay:5s;width:4px;height:4px"></span>
+    </div>
+
+    <span class="brand">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 2v20M4.5 6.5l15 11M19.5 6.5l-15 11M12 6l-2.5-2M12 6l2.5-2M12 18l-2.5 2M12 18l2.5 2"/></svg>
+      겨울 생활 꿀템 추천기
+    </span>
+
+    <h1>오늘, 집에서<br><em>뭐가 제일 불편</em>하세요?</h1>
+    <p class="sub">두 가지만 골라 주시면 지금 상황에 딱 맞는 겨울 생활템을 1분 만에 찾아 드려요.</p>
+  </header>
+
+  <p class="disc" role="note">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.6v.1"/></svg>
+    <span><strong>이 페이지의 추천 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</strong><br>가격·후기는 작성 시점 기준이며, 판매처 사정에 따라 달라질 수 있어요.</span>
+  </p>
+
+  <main>
+    <!-- QUIZ -->
+    <section class="quiz" id="quiz" aria-labelledby="quizTitle">
+      <div class="quiz-head">
+        <span class="step-label" id="quizTitle">1분 상황 체크</span>
+        <span class="step-num" id="stepNum">1 / 2</span>
+      </div>
+      <div class="bar" aria-hidden="true"><i id="barFill"></i></div>
+
+      <div id="quizBody">
+        <h2 class="q" id="qText">주로 어디서 쓰실 건가요?</h2>
+        <p class="q-hint" id="qHint">가장 가까운 곳을 골라 주세요.</p>
+        <div class="opts" id="opts" role="group" aria-labelledby="qText"></div>
+      </div>
+
+      <div class="result" id="result" aria-live="polite"></div>
+
+      <button class="back" id="backBtn" type="button" hidden>← 이전 질문으로</button>
+    </section>
+
+    <!-- ALL ITEMS -->
+    <section class="section" aria-labelledby="allTitle">
+      <div class="sec-head">
+        <h2 id="allTitle">이번 겨울 추천템 전체 보기</h2>
+        <span>5가지 상황</span>
+      </div>
+      <div class="chips" role="group" aria-label="상황별 필터">
+        <button class="chip" type="button" data-cat="all" aria-pressed="true">전체</button>
+        <button class="chip" type="button" data-cat="dry" aria-pressed="false">사무실·실내 건조</button>
+        <button class="chip" type="button" data-cat="cold" aria-pressed="false">자취방·한파</button>
+        <button class="chip" type="button" data-cat="skin" aria-pressed="false">피부·보습</button>
+        <button class="chip" type="button" data-cat="lint" aria-pressed="false">니트·보풀</button>
+        <button class="chip" type="button" data-cat="hands" aria-pressed="false">손 시림·외출</button>
+      </div>
+      <div class="grid" id="grid"></div>
+    </section>
+
+    <footer class="foot">
+      <p class="disc" role="note">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.6v.1"/></svg>
+        <span><strong>이 페이지의 추천 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</strong></span>
+      </p>
+      <p class="fine">
+        <b>안내</b> · 표시된 가격과 상품평 수는 쿠팡 파트너스 화면에서 확인한 작성 시점 기준이며, 쿠폰·특가 적용 여부에 따라 실제 결제 금액은 달라질 수 있어요.
+        상품 사양과 배송 조건은 구매 페이지에서 한 번 더 확인해 주세요. <br>
+        <b>© 겨울 생활 꿀템 추천기</b> · 링크를 눌러 구매하시면 동일한 가격에 판매 수수료 일부가 이 페이지 운영에 사용됩니다.
+      </p>
+    </footer>
+  </main>
+</div>
+
+<script>
+(function () {
+  "use strict";
+
+  /* ---------------- 실데이터 (쿠팡 파트너스에서 발급·확인한 단축 링크) ---------------- */
+  var PRODUCTS = {
+    humidifier: {
+      id: "humidifier",
+      cat: "dry",
+      tag: "사무실 건조할 때",
+      name: "SUNGOD 미니 가습기 듀얼미스트 500ml",
+      vari: "무소음 무선 무드등 · 화이트(J8)",
+      price: "18,800원",
+      rate: "로켓배송",
+      note: "파트너스 판매가 기준이에요. 쿠팡 쿠폰이 붙으면 12,800원으로 표시된 적도 있어요.",
+      reviews: "상품평 7,140개 · 평점 4.5",
+      stars: true,
+      pros: [
+        "듀얼 미스트에 500ml 물통 — 하루 종일 책상 위에 두기 좋아요",
+        "전원 코드 없이 무선으로 옮겨 쓸 수 있고 무드등으로도 써요",
+        "큰 가습기 놓기 애매한 사무실·원룸 책상에 딱 맞는 크기"
+      ],
+      tags: ["사무실 건조할 때", "자기 전 목 칼칼할 때", "겨울 정전기"],
+      url: "https://link.coupang.com/a/i7kh7YhJ6G",
+      icon: "humidifier"
+    },
+    lotion: {
+      id: "lotion",
+      cat: "skin",
+      tag: "피부 당길 때",
+      name: "일리윤 울트라 리페어 바디로션 528ml",
+      vari: "1개 · 대용량",
+      price: "12,750원",
+      rate: "48% 할인",
+      note: "정가 24,900원 → 12,750원. 골드박스 특가라 기간이 지나면 가격이 돌아갈 수 있어요.",
+      reviews: "상품평 52,171개 · 한 달 2만 명 이상 구매",
+      stars: false,
+      pros: [
+        "샤워 직후 물기가 살짝 남았을 때 바르면 흡수가 편해요",
+        "팔꿈치·무릎·정강이처럼 잘 트는 곳은 한 번 더",
+        "528ml 대용량이라 온 가족이 겨울 내내 같이 쓰기 좋아요"
+      ],
+      tags: ["피부 당길 때", "샤워 후 각질", "온 가족 보습"],
+      url: "https://link.coupang.com/a/i74EnVJz1o",
+      icon: "lotion"
+    },
+    debobbler: {
+      id: "debobbler",
+      cat: "lint",
+      tag: "겨울 니트 관리",
+      name: "필립스 보풀제거기 GC-026",
+      vari: "블루",
+      price: "14,600원",
+      rate: "41% 할인",
+      note: "정가 25,000원 → 14,600원. 로켓배송, 한 달 1만 명 이상 구매.",
+      reviews: "상품평 42,690개",
+      stars: false,
+      pros: [
+        "겨울 니트·코트 깃에 앉은 보풀을 한 번에 정리",
+        "손으로 뜯다 옷을 망칠 일이 없어요",
+        "한 번 사두면 몇 해째 꺼내 쓰는 겨울 필수품"
+      ],
+      tags: ["겨울 니트 관리", "코트 보풀", "한 달 1만 명 구매"],
+      url: "https://link.coupang.com/a/i74Cmyrnr2",
+      icon: "debobbler"
+    },
+    heater: {
+      id: "heater",
+      cat: "cold",
+      tag: "자취방 추울 때",
+      name: "홈플래닛 접이식 파티션 히터 D2401",
+      vari: "그레이",
+      price: "32,990원",
+      rate: "15% 할인",
+      note: "정가 38,990원 → 32,990원. 내일 도착·무료배송.",
+      reviews: "상품평 412개",
+      stars: false,
+      pros: [
+        "접이식이라 안 쓸 땐 세워 두면 좁은 원룸에서도 자리 차지가 적어요",
+        "난방 전체를 켜기 아까운 밤, 발밑만 따뜻하게 쓰기 좋아요",
+        "책상 아래·소파 옆처럼 좁은 공간에 두기 편해요"
+      ],
+      tags: ["자취방 추울 때", "발밑 난방", "좁은 원룸"],
+      url: "https://link.coupang.com/a/i74zJNaXK0",
+      icon: "heater"
+    },
+    hotpack: {
+      id: "hotpack",
+      cat: "hands",
+      tag: "출퇴근 손 시릴 때",
+      name: "해피데이 포켓용 핫팩 100g",
+      vari: "20개입",
+      price: "약 8천 원대",
+      rate: "8만 리뷰",
+      note: "가격은 판매처 표시에 따라 조금씩 달라요. 구매 페이지에서 확인해 주세요.",
+      reviews: "상품평 8만 개 이상",
+      stars: false,
+      pros: [
+        "주머니에 하나 쏙 — 출퇴근·산책할 때 손이 덜 시려워요",
+        "20개입이라 한 겨울 나눠 쓰기 좋아요",
+        "가방에 몇 개 미리 넣어 두면 급할 때 요긴해요"
+      ],
+      tags: ["출퇴근 손 시릴 때", "등산·산책", "가성비 겨울템"],
+      url: "https://link.coupang.com/a/i2GjjHRDFY",
+      icon: "hotpack"
+    }
+  };
+
+  /* ---------------- 퀴즈 데이터 ---------------- */
+  var PLACES = [
+    { id: "office", label: "사무실·학교", desc: "하루 대부분 앉아 있는 자리", icon: "desk" },
+    { id: "home", label: "집·자취방", desc: "원룸, 좁은 방, 잘 때", icon: "home" },
+    { id: "outside", label: "출퇴근·외출길", desc: "걷고, 기다리고, 타고", icon: "walk" },
+    { id: "wardrobe", label: "옷장·외출 준비", desc: "겨울 옷 꺼내 입을 때", icon: "shirt" }
+  ];
+
+  var CONCERNS = {
+    office: [
+      { label: "난방 때문에 목·코가 칼칼해요", key: "dry", picks: ["humidifier", "lotion"] },
+      { label: "책상이 건조하고 정전기가 튀어요", key: "dry2", picks: ["humidifier"] },
+      { label: "앉아 있으면 발밑이 시려요", key: "cold", picks: ["heater"] },
+      { label: "니트·가디건에 보풀이 보여요", key: "lint", picks: ["debobbler"] }
+    ],
+    home: [
+      { label: "방이 좁고 금방 추워져요", key: "cold", picks: ["heater"] },
+      { label: "샤워 후 피부가 당기고 각질이 일어요", key: "skin", picks: ["lotion"] },
+      { label: "자고 일어나면 목이 칼칼해요", key: "dry", picks: ["humidifier"] },
+      { label: "겨울 니트가 보풀로 지저분해 보여요", key: "lint", picks: ["debobbler"] }
+    ],
+    outside: [
+      { label: "출퇴근길 손이 시려요", key: "hands", picks: ["hotpack"] },
+      { label: "실내 들어가면 손등·입술이 트더라고요", key: "skin", picks: ["lotion", "hotpack"] },
+      { label: "코트 깃·니트에 보풀이 붙어요", key: "lint", picks: ["debobbler"] }
+    ],
+    wardrobe: [
+      { label: "니트에 보풀이 잔뜩 났어요", key: "lint", picks: ["debobbler"] },
+      { label: "옷 갈아입을 때 정전기가 튀어요", key: "dry", picks: ["humidifier"] },
+      { label: "외출 준비하는데 손이 시려요", key: "hands", picks: ["hotpack"] }
+    ]
+  };
+
+  /* ---------------- 아이콘 ---------------- */
+  var ICONS = {
+    humidifier: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 7c0 0-3 3.6-3 5.6a3 3 0 0 0 6 0C27 10.6 24 7 24 7z"/><path d="M18 16c-1.2 2-2 4.1-2 6.2"/><path d="M30 16c1.2 2 2 4.1 2 6.2"/><rect x="12" y="22" width="24" height="19" rx="5"/><path d="M12 30h24"/><circle cx="24" cy="35.5" r="2.4"/></svg>',
+    lotion: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="15" y="19" width="18" height="22" rx="4"/><path d="M21 19v-4a3 3 0 0 1 3-3h0a3 3 0 0 1 3 3v4"/><path d="M24 12V8h6"/><path d="M19 27h10"/><path d="M19 33h10"/></svg>',
+    debobbler: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="16" y="6" width="16" height="16" rx="5"/><path d="M18 22h12"/><circle cx="24" cy="33" r="9"/><path d="M21 30h.01M24 30h.01M27 30h.01M21 33h.01M24 33h.01M27 33h.01M21 36h.01M24 36h.01M27 36h.01"/></svg>',
+    heater: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="14" width="32" height="20" rx="4"/><path d="M16 20v8M21 20v8M26 20v8M31 20v8"/><path d="M14 38l2-4M34 38l-2-4"/><path d="M24 7v3"/></svg>',
+    hotpack: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="11" y="14" width="26" height="28" rx="6"/><path d="M17 21h14"/><path d="M24 26c-1.6 2-2.6 3.3-2.6 4.6a2.6 2.6 0 0 0 5.2 0c0-1.3-1-2.6-2.6-4.6z"/><path d="M18 8l2 4M30 8l-2 4"/></svg>',
+    desk: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="10" rx="2"/><path d="M8 18.5h8M12 14.5v4"/></svg>',
+    home: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 10.5 12 4l8.5 6.5"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-5h4v5"/></svg>',
+    walk: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="13" cy="4.6" r="1.9"/><path d="M11.5 21l1.4-5-2-2 1-4"/><path d="M11.9 10 9 13.5l-1 4"/><path d="M12.5 8.6l2.6 2 2.4.6"/></svg>',
+    shirt: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3.5 12 6l3-2.5 3.5 2L21 9l-2.5 2-1.5-1v9.5H7V10L5.5 11 3 9l2.5-3.5z"/></svg>',
+    check: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 12.5 9 17l10.5-10"/></svg>',
+    star: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3.5 2.6 5.4 5.9.8-4.3 4.1 1.1 5.8L12 16.9l-5.3 2.7 1.1-5.8L3.5 9.7l5.9-.8z"/></svg>',
+    cart: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 4h2l2.2 11h10.6l2.2-8H6"/><circle cx="9" cy="19" r="1.6"/><circle cx="17" cy="19" r="1.6"/></svg>'
+  };
+
+  /* ---------------- DOM ---------------- */
+  var qText = document.getElementById("qText");
+  var qHint = document.getElementById("qHint");
+  var optsEl = document.getElementById("opts");
+  var stepNum = document.getElementById("stepNum");
+  var barFill = document.getElementById("barFill");
+  var quizBody = document.getElementById("quizBody");
+  var resultEl = document.getElementById("result");
+  var backBtn = document.getElementById("backBtn");
+  var gridEl = document.getElementById("grid");
+
+  var state = { step: 0, place: null, concern: null };
+
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+
+  function cardHTML(p, tagText) {
+    var stars = p.stars
+      ? '<div class="stars">' + ICONS.star + "<span>" + esc(p.reviews) + "</span></div>"
+      : '<div class="stars" style="color:#7f93a8">' + ICONS.star + "<span>" + esc(p.reviews) + "</span></div>";
+
+    return '' +
+      '<article class="card">' +
+        '<div class="card-top">' +
+          '<span class="card-ico">' + ICONS[p.icon] + '</span>' +
+          '<span class="card-tag">' + esc(tagText || p.tag) + '</span>' +
+        '</div>' +
+        '<h3>' + esc(p.name) + '</h3>' +
+        '<p class="vari">' + esc(p.vari) + '</p>' +
+        '<div class="price"><b>' + esc(p.price) + '</b>' +
+          (p.rate ? '<span class="rate">' + esc(p.rate) + '</span>' : '') +
+        '</div>' +
+        '<p class="price-note">' + esc(p.note) + '</p>' +
+        stars +
+        '<ul class="pros">' + p.pros.map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("") + '</ul>' +
+        '<a class="cta" href="' + esc(p.url) + '" target="_blank" rel="sponsored noopener noreferrer">' +
+          ICONS.cart + '<span>쿠팡에서 가격 보기</span>' +
+        '</a>' +
+        '<p class="mini-note">가격·재고는 쿠팡 페이지 기준이에요</p>' +
+      '</article>';
+  }
+
+  function renderOptions() {
+    var list = state.step === 0
+      ? PLACES.map(function (p) { return { label: p.label, desc: p.desc, icon: p.icon, val: p.id }; })
+      : CONCERNS[state.place].map(function (c) { return { label: c.label, desc: "", icon: null, val: c.key }; });
+
+    optsEl.innerHTML = list.map(function (o) {
+      return '<button class="opt" type="button" data-val="' + esc(o.val) + '">' +
+        '<span class="oi">' + (ICONS[o.icon] || ICONS.check) + '</span>' +
+        '<span class="ot">' + esc(o.label) + (o.desc ? "<small>" + esc(o.desc) + "</small>" : "") + '</span>' +
+        '<span class="arrow" aria-hidden="true">›</span>' +
+        '</button>';
+    }).join("");
+
+    qText.textContent = state.step === 0 ? "주로 어디서 쓰실 건가요?" : "요즘 제일 불편한 건 뭔가요?";
+    qHint.textContent = state.step === 0 ? "가장 가까운 곳을 골라 주세요." : "하나만 골라 주세요. 바로 추천해 드릴게요.";
+    stepNum.textContent = (state.step + 1) + " / 2";
+    barFill.style.width = state.step === 0 ? "50%" : "100%";
+    backBtn.hidden = state.step === 0;
+  }
+
+  function showStep(n) {
+    state.step = n;
+    quizBody.style.display = "";
+    resultEl.classList.remove("on");
+    resultEl.innerHTML = "";
+    backBtn.hidden = n === 0;
+    renderOptions();
+    backBtn.hidden = n === 0;
+  }
+
+  function findConcern(key) {
+    var arr = CONCERNS[state.place] || [];
+    for (var i = 0; i < arr.length; i++) { if (arr[i].key === key) return arr[i]; }
+    return null;
+  }
+
+  function showResult() {
+    var c = findConcern(state.concern);
+    if (!c) { showStep(1); return; }
+    var primary = PRODUCTS[c.picks[0]];
+    var secondary = c.picks.length > 1 ? PRODUCTS[c.picks[1]] : null;
+    var placeLabel = (PLACES.filter(function (p) { return p.id === state.place; })[0] || {}).label || "";
+
+    var two = !!secondary;
+    quizBody.style.display = "none";
+    backBtn.hidden = true;
+    stepNum.textContent = "2 / 2";
+    barFill.style.width = "100%";
+    resultEl.classList.add("on");
+    resultEl.innerHTML =
+      '<div class="verdict">' + ICONS.check + '<span>' + esc(placeLabel) + " · " + esc(c.label) + '</span></div>' +
+      '<p class="q" style="font-size:17px;margin-bottom:10px">' + (two ? "이 두 가지면 해결돼요" : "지금 상황엔 이거 하나면 돼요") + '</p>' +
+      '<div class="rec-label">' + (two ? "추천 1" : "지금 상황 맞춤") + '</div>' +
+      cardHTML(primary, "지금 상황 1순위") +
+      (secondary ? '<div class="rec-label">같이 두면 더 편해요</div>' + cardHTML(secondary, "같이 쓰면 좋은") : '') +
+      '<p class="disc" style="margin-top:14px">' +
+        '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.6v.1"/></svg>' +
+        '<span>이 페이지의 추천 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span>' +
+      '</p>' +
+      '<div class="actions">' +
+        '<button class="btn-ghost" type="button" id="againBtn">다시 고르기</button>' +
+        '<button class="btn-ghost" type="button" id="shareBtn">결과 링크 복사</button>' +
+      '</div>';
+
+    var again = document.getElementById("againBtn");
+    if (again) again.addEventListener("click", resetQuiz);
+    var share = document.getElementById("shareBtn");
+    if (share) share.addEventListener("click", function () {
+      var url = location.origin + location.pathname + "?place=" + encodeURIComponent(state.place) + "&c=" + encodeURIComponent(state.concern);
+      var done = function () { share.textContent = "링크를 복사했어요"; setTimeout(function () { share.textContent = "결과 링크 복사"; }, 1800); };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(done, done);
+      } else {
+        var t = document.createElement("textarea");
+        t.value = url; document.body.appendChild(t); t.select();
+        try { document.execCommand("copy"); } catch (e) {}
+        document.body.removeChild(t); done();
+      }
+    });
+
+    try {
+      history.replaceState(null, "", "?place=" + encodeURIComponent(state.place) + "&c=" + encodeURIComponent(state.concern));
+    } catch (e) { /* file:// 에서는 무시 */ }
+
+    resultEl.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+
+  function resetQuiz() {
+    state.place = null; state.concern = null;
+    try { history.replaceState(null, "", location.pathname); } catch (e) {}
+    barFill.style.width = "50%";
+    showStep(0);
+  }
+
+  optsEl.addEventListener("click", function (e) {
+    var btn = e.target.closest ? e.target.closest(".opt") : null;
+    if (!btn) return;
+    var val = btn.getAttribute("data-val");
+    if (state.step === 0) {
+      state.place = val;
+      state.concern = null;
+      state.step = 1;
+      setTimeout(function () {
+        quizBody.style.display = "";
+        resultEl.classList.remove("on");
+        renderOptions();
+      }, 140);
+    } else {
+      state.concern = val;
+      showResult();
+    }
+  });
+
+  backBtn.addEventListener("click", function () {
+    if (state.step === 1) showStep(0);
+  });
+
+  /* ---------------- 전체 보기 ---------------- */
+  var ALL = [PRODUCTS.humidifier, PRODUCTS.lotion, PRODUCTS.debobbler, PRODUCTS.heater, PRODUCTS.hotpack];
+
+  function renderGrid(cat) {
+    var list = cat === "all" ? ALL : ALL.filter(function (p) { return p.cat === cat; });
+    gridEl.innerHTML = list.map(function (p) { return cardHTML(p, p.tag); }).join("");
+  }
+
+  document.querySelectorAll(".chip").forEach(function (chip) {
+    chip.addEventListener("click", function () {
+      document.querySelectorAll(".chip").forEach(function (c) { c.setAttribute("aria-pressed", "false"); });
+      chip.setAttribute("aria-pressed", "true");
+      renderGrid(chip.getAttribute("data-cat"));
+    });
+  });
+
+  /* ---------------- 초기화 ---------------- */
+  renderGrid("all");
+  showStep(0);
+
+  /* 공유 링크로 들어온 경우 바로 결과 보여주기 */
+  (function () {
+    var qs = new URLSearchParams(location.search);
+    var pl = qs.get("place"), c = qs.get("c");
+    if (!pl || !c) return;
+    var placeOk = PLACES.some(function (p) { return p.id === pl; });
+    if (!placeOk) return;
+    state.place = pl;
+    var found = findConcern(c);
+    if (!found) return;
+    state.concern = c;
+    showResult();
+  })();
+})();
+</script>
+</body>
+</html>
