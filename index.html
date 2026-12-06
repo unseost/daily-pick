@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#eaf4ff">
-<title>겨울 생활 꿀템 추천기 — 1분이면 딱 맞는 겨울템</title>
-<meta name="description" content="사무실 건조함, 자취방 한파, 피부 당김, 니트 보풀, 출퇴근 손시림까지. 두 가지만 고르면 지금 상황에 딱 맞는 겨울 생활 꿀템을 골라 드려요.">
-<meta property="og:title" content="겨울 생활 꿀템 추천기 — 1분이면 딱 맞는 겨울템">
+<title>오늘의 겨울·생활 꿀템 추천기 — 1분이면 딱 맞는 겨울템</title>
+<meta name="description" content="사무실 건조함, 자취방 한파, 어깨·무릎 시림, 피부 당김, 니트 보풀, 출퇴근 손시림까지. 두 가지만 고르면 지금 상황에 딱 맞는 겨울·생활 꿀템을 골라 드려요.">
+<meta property="og:title" content="오늘의 겨울·생활 꿀템 추천기 — 1분이면 딱 맞는 겨울템">
 <meta property="og:description" content="두 가지만 고르면 지금 상황에 맞는 겨울 생활템을 찾아 드려요. 사무실 건조·자취방 한파·피부 보습·니트 관리·손 시림.">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary">
@@ -212,6 +212,16 @@
   .grid{display:flex;flex-direction:column;gap:10px}
 
   /* ---------- footer ---------- */
+  .hub{
+    display:flex;align-items:center;gap:10px;justify-content:space-between;
+    margin:26px 0 0;padding:14px 16px;text-decoration:none;
+    background:linear-gradient(135deg,#fff,#eff7ff);border:1.5px solid #d9ebfb;border-radius:16px;
+    box-shadow:var(--shadow-sm);transition:transform .14s ease,border-color .14s ease
+  }
+  .hub:hover{transform:translateY(-1px);border-color:#a9d2f3}
+  .hub .hub-t{font-size:13.5px;font-weight:800;color:var(--ink);display:block}
+  .hub .hub-s{font-size:11.5px;color:var(--muted);font-weight:600;display:block;margin-top:1px}
+  .hub .hub-arrow{font-size:16px;font-weight:800;color:#8fb9dd;flex:0 0 auto}
   .foot{margin-top:26px;padding-top:18px;border-top:1px dashed #cfe1f2}
   .foot .disc{margin:0 0 12px}
   .fine{font-size:11px;color:#93a9bf;line-height:1.6;margin:0}
@@ -245,11 +255,11 @@
 
     <span class="brand">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 2v20M4.5 6.5l15 11M19.5 6.5l-15 11M12 6l-2.5-2M12 6l2.5-2M12 18l-2.5 2M12 18l2.5 2"/></svg>
-      겨울 생활 꿀템 추천기
+      오늘의 겨울·생활 꿀템
     </span>
 
     <h1>오늘, 집에서<br><em>뭐가 제일 불편</em>하세요?</h1>
-    <p class="sub">두 가지만 골라 주시면 지금 상황에 딱 맞는 겨울 생활템을 1분 만에 찾아 드려요.</p>
+    <p class="sub">두 가지만 골라 주시면 지금 상황에 딱 맞는 겨울·생활템을 1분 만에 찾아 드려요.</p>
   </header>
 
   <p class="disc" role="note">
@@ -281,18 +291,27 @@
     <section class="section" aria-labelledby="allTitle">
       <div class="sec-head">
         <h2 id="allTitle">이번 겨울 추천템 전체 보기</h2>
-        <span>5가지 상황</span>
+        <span>12가지 아이템</span>
       </div>
       <div class="chips" role="group" aria-label="상황별 필터">
         <button class="chip" type="button" data-cat="all" aria-pressed="true">전체</button>
         <button class="chip" type="button" data-cat="dry" aria-pressed="false">사무실·실내 건조</button>
         <button class="chip" type="button" data-cat="cold" aria-pressed="false">자취방·한파</button>
-        <button class="chip" type="button" data-cat="skin" aria-pressed="false">피부·보습</button>
-        <button class="chip" type="button" data-cat="lint" aria-pressed="false">니트·보풀</button>
+        <button class="chip" type="button" data-cat="warm" aria-pressed="false">온열·찜질</button>
         <button class="chip" type="button" data-cat="hands" aria-pressed="false">손 시림·외출</button>
+        <button class="chip" type="button" data-cat="skin" aria-pressed="false">피부·보습</button>
+        <button class="chip" type="button" data-cat="lint" aria-pressed="false">니트·보풀·청소</button>
       </div>
       <div class="grid" id="grid"></div>
     </section>
+
+    <a class="hub" href="links.html">
+      <span>
+        <span class="hub-t">유튜브·블로그도 함께 보기</span>
+        <span class="hub-s">오분잡학 채널과 생활 블로그 링크 모음</span>
+      </span>
+      <span class="hub-arrow" aria-hidden="true">→</span>
+    </a>
 
     <footer class="foot">
       <p class="disc" role="note">
@@ -302,7 +321,7 @@
       <p class="fine">
         <b>안내</b> · 표시된 가격과 상품평 수는 쿠팡 파트너스 화면에서 확인한 작성 시점 기준이며, 쿠폰·특가 적용 여부에 따라 실제 결제 금액은 달라질 수 있어요.
         상품 사양과 배송 조건은 구매 페이지에서 한 번 더 확인해 주세요. <br>
-        <b>© 겨울 생활 꿀템 추천기</b> · 링크를 눌러 구매하시면 동일한 가격에 판매 수수료 일부가 이 페이지 운영에 사용됩니다.
+        <b>© 오늘의 겨울·생활 꿀템 (Daily Pick)</b> · 링크를 눌러 구매하시면 같은 가격에 판매 수수료 일부가 이 페이지 운영에 쓰입니다.
       </p>
     </footer>
   </main>
@@ -413,6 +432,146 @@
       tags: ["출퇴근 손 시릴 때", "등산·산책", "가성비 겨울템"],
       url: "https://link.coupang.com/a/i2GjjHRDFY",
       icon: "hotpack"
+    },
+    fanHeater: {
+      id: "fanHeater",
+      cat: "cold",
+      tag: "자취방·발밑 한파",
+      name: "한일전기 PTC 미니 온풍기 HEF-101MINI",
+      vari: "화이트 · 1~2인용",
+      price: "48,900원",
+      rate: "38% 할인",
+      note: "정가 79,900원 → 일반 할인가 48,900원. 쿠팡 와우 가입 쿠폰이 붙으면 29,900원까지 내려간 표시도 있었어요.",
+      reviews: "상품평 1,620개 · 평점 4.5 · 한 달 1,000명 이상 구매",
+      stars: true,
+      pros: [
+        "PTC 방식이라 전원을 넣으면 따뜻한 바람이 바로 나와요",
+        "방 전체 난방을 켜기 아까운 아침·밤에 발밑만 데우기 좋아요",
+        "1~2인용 미니 사이즈라 책상 밑·좁은 원룸에도 놓기 편해요"
+      ],
+      tags: ["자취방 한파", "발밑 난방", "출근 전 옷 갈아입을 때"],
+      url: "https://link.coupang.com/a/jcvb5D9V0K",
+      icon: "heater"
+    },
+    handCleaner: {
+      id: "handCleaner",
+      cat: "lint",
+      tag: "겨울 침구·소파 청소",
+      name: "홈플래닛 무선 핸디 청소기 WL05",
+      vari: "화이트 · 충전식 무선",
+      price: "21,990원",
+      rate: "21% 할인",
+      note: "정가 27,990원 → 일반 할인가 21,990원. 로켓배송·무료배송으로 내일 새벽 도착.",
+      reviews: "상품평 7,652개 · 평점 4.5 · 한 달 1,000명 이상 구매",
+      stars: true,
+      pros: [
+        "이불·소파·커튼처럼 세탁기 넣기 번거로운 곳의 먼지를 털어내기 좋아요",
+        "겨울에는 창문 열기가 어려워 침구 먼지가 쌓이기 쉬워요",
+        "무선 핸디형이라 선 걸림 없이 필요한 자리로 들고 가 쓸 수 있어요"
+      ],
+      tags: ["침구 먼지", "소파 청소", "겨울 집안 청소"],
+      url: "https://link.coupang.com/a/jcQxRdlmV2",
+      icon: "cleaner"
+    },
+    heatingPad: {
+      id: "heatingPad",
+      cat: "warm",
+      tag: "어깨·허리 시릴 때",
+      name: "디누스 다용도 온열 전기 찜질기 RVE-200L",
+      vari: "네이비 · 한일전기 국내생산",
+      price: "2만 원대",
+      rate: "정가 42,900원",
+      note: "판매처·쿠폰에 따라 2만 원대 중반~후반으로 보여요. 파트너스 기준 26,910원(37%)이었고, 추적 사이트에서는 28,900원으로 관측됐어요.",
+      reviews: "리뷰 1,000개 이상 · 평점 4.4~4.5",
+      stars: true,
+      pros: [
+        "전원만 넣으면 되는 온열 찜질 — 겨울 저녁 소파에서 어깨·허리에 올려 두기 좋아요",
+        "네이비 패브릭이라 거실 인테리어에 부담 없이 놓을 수 있어요",
+        "로켓배송으로 받을 수 있고, 국내생산 제품이에요"
+      ],
+      tags: ["어깨 찜질", "허리 온열", "겨울 저녁 소파"],
+      url: "https://link.coupang.com/a/jd935Vp2cu",
+      icon: "warm"
+    },
+    cupWarmer: {
+      id: "cupWarmer",
+      cat: "dry",
+      tag: "사무실 커피 식을 때",
+      name: "TROSA 전기보온컵워머 3단 조절",
+      vari: "블랙 · 3단 온도",
+      price: "13,900원",
+      rate: "59% 할인",
+      note: "정가 34,000원. 쿠팡 웰컴백 쿠폰이 적용된 표시가라, 쿠폰이 없으면 19,700원대로 보일 수 있어요.",
+      reviews: "상품평 56개 · 평점 4.5 · 한 달 100명 이상 구매",
+      stars: true,
+      pros: [
+        "책상 위 커피·차가 미지근해지지 않게 오래 마실 수 있어요",
+        "3단 온도 조절이라 음료 종류와 취향에 맞춰 쓰기 좋아요",
+        "사무실 책상·홈카페 자리에 놓기 좋은 크기예요"
+      ],
+      tags: ["사무실 커피", "홈카페", "겨울 온수"],
+      url: "https://link.coupang.com/a/jevsncSkKa",
+      icon: "cup"
+    },
+    seatPad: {
+      id: "seatPad",
+      cat: "warm",
+      tag: "사무실 의자 시릴 때",
+      name: "HanilMedical 탄소열선 전기매트 전기방석 황토",
+      vari: "45×45cm · 1인용",
+      price: "9,900원",
+      rate: "67% 할인",
+      note: "정가 30,800원 → 일반 할인가 9,900원. 로켓배송·무료배송, 내일 도착.",
+      reviews: "상품평 7,835개 · 평점 4.5 · 한 달 3,000명 이상 구매",
+      stars: true,
+      pros: [
+        "사무실 의자에 깔면 하루 종일 앉아 있어도 엉덩이가 덜 시려요",
+        "45×45cm 1인용이라 의자·소파 어디에나 맞아요",
+        "만 원 아래 가격이라 하나 더 사 두기 부담이 없어요"
+      ],
+      tags: ["사무실 의자", "전기방석", "가성비 온열"],
+      url: "https://link.coupang.com/a/jfOYnlrMZg",
+      icon: "seat"
+    },
+    handWarmer: {
+      id: "handWarmer",
+      cat: "hands",
+      tag: "출퇴근 손 시릴 때",
+      name: "티엘팩토리 충전식 손난로 RY-HW5000",
+      vari: "플랫블랙 · 5,000mAh",
+      price: "14,000원",
+      rate: "43% 할인",
+      note: "정가 24,800원 → 14,000원. 로켓배송, 내일 도착.",
+      reviews: "상품평 5,379개 · 평점 4.5",
+      stars: true,
+      pros: [
+        "3단계 온도조절이라 주머니 속에서 오래 따뜻하게 쓸 수 있어요",
+        "5,000mAh 보조배터리로도 쓸 수 있어요",
+        "핫팩과 달리 매일 새로 사지 않아도 돼요"
+      ],
+      tags: ["충전식 손난로", "출퇴근", "겨울 산책"],
+      url: "https://link.coupang.com/a/jaQtx7DJOC",
+      icon: "handwarmer"
+    },
+    kneeBlanket: {
+      id: "kneeBlanket",
+      cat: "cold",
+      tag: "무릎·어깨 시릴 때",
+      name: "USB 전기무릎담요 9구역 무선 온열담요",
+      vari: "3단 조절 · 워셔블",
+      price: "25,800원",
+      rate: "42% 할인",
+      note: "정가 44,800원 → 25,800원. 로켓배송, 내일 도착. 1m 연장선 사은품 포함.",
+      reviews: "상품평 661개 · 평점 4.5",
+      stars: true,
+      pros: [
+        "무릎·어깨에 걸치는 망토형이라 앉아서도 입고 쓸 수 있어요",
+        "9구역 열선에 3단 조절 — 한쪽만 덥거나 찬 느낌이 덜해요",
+        "세탁 가능(워셔블)이라 한 겨울 내내 쓰기 좋아요"
+      ],
+      tags: ["무릎 담요", "온열 망토", "홈오피스"],
+      url: "https://link.coupang.com/a/jbbT4gSyhU",
+      icon: "blanket"
     }
   };
 
@@ -427,25 +586,28 @@
   var CONCERNS = {
     office: [
       { label: "난방 때문에 목·코가 칼칼해요", key: "dry", picks: ["humidifier", "lotion"] },
+      { label: "앉아 있으면 엉덩이·발밑이 시려요", key: "cold", picks: ["seatPad", "heater"] },
+      { label: "커피가 금방 미지근해져요", key: "cup", picks: ["cupWarmer"] },
       { label: "책상이 건조하고 정전기가 튀어요", key: "dry2", picks: ["humidifier"] },
-      { label: "앉아 있으면 발밑이 시려요", key: "cold", picks: ["heater"] },
       { label: "니트·가디건에 보풀이 보여요", key: "lint", picks: ["debobbler"] }
     ],
     home: [
-      { label: "방이 좁고 금방 추워져요", key: "cold", picks: ["heater"] },
+      { label: "방이 좁고 금방 추워져요", key: "cold", picks: ["fanHeater", "heater"] },
+      { label: "소파에 앉아 있으면 무릎이 시려요", key: "knee", picks: ["kneeBlanket", "heatingPad"] },
+      { label: "어깨·허리가 뻐근하고 시려요", key: "warm", picks: ["heatingPad"] },
       { label: "샤워 후 피부가 당기고 각질이 일어요", key: "skin", picks: ["lotion"] },
       { label: "자고 일어나면 목이 칼칼해요", key: "dry", picks: ["humidifier"] },
-      { label: "겨울 니트가 보풀로 지저분해 보여요", key: "lint", picks: ["debobbler"] }
+      { label: "이불·소파 먼지가 신경 쓰여요", key: "clean", picks: ["handCleaner"] }
     ],
     outside: [
-      { label: "출퇴근길 손이 시려요", key: "hands", picks: ["hotpack"] },
-      { label: "실내 들어가면 손등·입술이 트더라고요", key: "skin", picks: ["lotion", "hotpack"] },
+      { label: "출퇴근길 손이 시려요", key: "hands", picks: ["handWarmer", "hotpack"] },
+      { label: "실내 들어가면 손등·입술이 트더라고요", key: "skin", picks: ["lotion", "handWarmer"] },
       { label: "코트 깃·니트에 보풀이 붙어요", key: "lint", picks: ["debobbler"] }
     ],
     wardrobe: [
       { label: "니트에 보풀이 잔뜩 났어요", key: "lint", picks: ["debobbler"] },
       { label: "옷 갈아입을 때 정전기가 튀어요", key: "dry", picks: ["humidifier"] },
-      { label: "외출 준비하는데 손이 시려요", key: "hands", picks: ["hotpack"] }
+      { label: "외출 준비하는데 손이 시려요", key: "hands", picks: ["handWarmer", "hotpack"] }
     ]
   };
 
@@ -456,6 +618,12 @@
     debobbler: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="16" y="6" width="16" height="16" rx="5"/><path d="M18 22h12"/><circle cx="24" cy="33" r="9"/><path d="M21 30h.01M24 30h.01M27 30h.01M21 33h.01M24 33h.01M27 33h.01M21 36h.01M24 36h.01M27 36h.01"/></svg>',
     heater: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="14" width="32" height="20" rx="4"/><path d="M16 20v8M21 20v8M26 20v8M31 20v8"/><path d="M14 38l2-4M34 38l-2-4"/><path d="M24 7v3"/></svg>',
     hotpack: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="11" y="14" width="26" height="28" rx="6"/><path d="M17 21h14"/><path d="M24 26c-1.6 2-2.6 3.3-2.6 4.6a2.6 2.6 0 0 0 5.2 0c0-1.3-1-2.6-2.6-4.6z"/><path d="M18 8l2 4M30 8l-2 4"/></svg>',
+    cleaner: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="21" y="7" width="9" height="14" rx="3.5"/><path d="M12 21h18l6 17H18z"/><path d="M30 14h5"/><path d="M16 31h12"/></svg>',
+    warm: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="30" width="32" height="8" rx="4"/><path d="M16 24c0-3 4-3 4-6s-4-3-4-6"/><path d="M24 24c0-3 4-3 4-6s-4-3-4-6"/><path d="M32 24c0-3 4-3 4-6s-4-3-4-6"/></svg>',
+    cup: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h19v13a5 5 0 0 1-5 5h-9a5 5 0 0 1-5-5z"/><path d="M31 24h3.5a4.5 4.5 0 0 1 0 9H31"/><path d="M18 12c0 2 2 2 2 4M25 12c0 2 2 2 2 4"/></svg>',
+    seat: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="14" width="30" height="21" rx="8"/><path d="M17 24h14"/><path d="M14 39h20"/></svg>',
+    handwarmer: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="24" cy="27" rx="11" ry="12"/><path d="M20 21c0-2.5 2-2.5 2-5M26 21c0-2.5 2-2.5 2-5"/><path d="M24 30c-1.4 1.7-2.2 2.8-2.2 3.9a2.2 2.2 0 0 0 4.4 0c0-1.1-.8-2.2-2.2-3.9z"/></svg>',
+    blanket: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 12h26v25H11z"/><path d="M11 21h26"/><path d="M19 21v16"/><path d="M27 21v16"/><path d="M15 8h18"/></svg>',
     desk: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="10" rx="2"/><path d="M8 18.5h8M12 14.5v4"/></svg>',
     home: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 10.5 12 4l8.5 6.5"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-5h4v5"/></svg>',
     walk: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="13" cy="4.6" r="1.9"/><path d="M11.5 21l1.4-5-2-2 1-4"/><path d="M11.9 10 9 13.5l-1 4"/><path d="M12.5 8.6l2.6 2 2.4.6"/></svg>',
@@ -628,7 +796,11 @@
   });
 
   /* ---------------- 전체 보기 ---------------- */
-  var ALL = [PRODUCTS.humidifier, PRODUCTS.lotion, PRODUCTS.debobbler, PRODUCTS.heater, PRODUCTS.hotpack];
+  var ALL = [
+    PRODUCTS.fanHeater, PRODUCTS.seatPad, PRODUCTS.cupWarmer, PRODUCTS.humidifier,
+    PRODUCTS.heatingPad, PRODUCTS.kneeBlanket, PRODUCTS.handWarmer, PRODUCTS.hotpack,
+    PRODUCTS.lotion, PRODUCTS.debobbler, PRODUCTS.handCleaner, PRODUCTS.heater
+  ];
 
   function renderGrid(cat) {
     var list = cat === "all" ? ALL : ALL.filter(function (p) { return p.cat === cat; });
