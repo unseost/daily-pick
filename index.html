@@ -292,7 +292,7 @@
     <section class="section" aria-labelledby="allTitle">
       <div class="sec-head">
         <h2 id="allTitle">이번 겨울 추천템 전체 보기</h2>
-        <span>12가지 아이템</span>
+        <span>14가지 아이템</span>
       </div>
       <div class="chips" role="group" aria-label="상황별 필터">
         <button class="chip" type="button" data-cat="all" aria-pressed="true">전체</button>
@@ -334,6 +334,46 @@
 
   /* ---------------- 실데이터 (쿠팡 파트너스에서 발급·확인한 단축 링크) ---------------- */
   var PRODUCTS = {
+    eyeMask: {
+      id: "eyeMask",
+      cat: "warm",
+      tag: "눈 피곤할 때",
+      name: "오늘하루 스팀 아이마스크 온열안대 수면안대 눈찜질팩",
+      vari: "1세트 50개 · 무향",
+      price: "15,880원",
+      rate: "45% 할인",
+      note: "정가 29,000원 → 15,880원. 50매입이라 1매 약 320원꼴 — 매일 한 장씩 써도 부담이 적어요. 로켓배송·무료배송.",
+      reviews: "상품평 638개 · 만족도 '좋음' 79%",
+      stars: false,
+      pros: [
+        "눈 위에 올리면 따뜻한 기운이 은은하게 퍼져 하루 종일 본 눈이 편해져요",
+        "수면안대처럼 빛도 가려 줘서 잠들기 전 눈을 쉬게 하기 좋아요",
+        "무향·50매입이라 향에 예민해도, 매일 써도 부담이 적어요"
+      ],
+      tags: ["눈 피로", "잠들기 전", "겨울 저녁 휴식"],
+      url: "https://link.coupang.com/a/jht1daN1XM",
+      icon: "eyeMask"
+    },
+    soapDispenser: {
+      id: "soapDispenser",
+      cat: "skin",
+      tag: "손 씻을 때",
+      name: "무아스 클린업 소프트버블 자동 손세정기 디스펜서 300ml",
+      vari: "화이트 · 300ml",
+      price: "28,900원",
+      rate: "19% 할인",
+      note: "정가 35,900원 → 28,900원. 로켓배송·무료배송. 쿠팡 쿠폰이 붙으면 결제가가 더 낮게 보일 수 있어요.",
+      reviews: "상품평 256개 · 만족도 '최고' 90%",
+      stars: false,
+      pros: [
+        "손을 대면 거품이 바로 나와, 더러운 손으로 펌프를 누를 일이 없어요",
+        "거품 타입이라 헹구는 시간이 짧고 물도 덜 써요",
+        "300ml 화이트라 세면대·주방 어디에 놓아도 어울려요"
+      ],
+      tags: ["자동 손세정기", "욕실", "손 씻기"],
+      url: "https://link.coupang.com/a/jhPwceQsDc",
+      icon: "dispenser"
+    },
     humidifier: {
       id: "humidifier",
       cat: "dry",
@@ -624,6 +664,8 @@
     cup: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h19v13a5 5 0 0 1-5 5h-9a5 5 0 0 1-5-5z"/><path d="M31 24h3.5a4.5 4.5 0 0 1 0 9H31"/><path d="M18 12c0 2 2 2 2 4M25 12c0 2 2 2 2 4"/></svg>',
     seat: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="14" width="30" height="21" rx="8"/><path d="M17 24h14"/><path d="M14 39h20"/></svg>',
     handwarmer: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="24" cy="27" rx="11" ry="12"/><path d="M20 21c0-2.5 2-2.5 2-5M26 21c0-2.5 2-2.5 2-5"/><path d="M24 30c-1.4 1.7-2.2 2.8-2.2 3.9a2.2 2.2 0 0 0 4.4 0c0-1.1-.8-2.2-2.2-3.9z"/></svg>',
+    eyeMask: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="10" y="16" width="28" height="16" rx="7"/><path d="M10 24H4"/><path d="M38 24h6"/><path d="M17 23c1.6-1.6 3.8-1.6 5.4 0"/><path d="M25.6 23c1.6-1.6 3.8-1.6 5.4 0"/></svg>',
+    dispenser: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="15" y="20" width="18" height="22" rx="5"/><rect x="20" y="14" width="6" height="6" rx="1.6"/><path d="M26 16h7"/><path d="M18 28h12"/><path d="M18 34h12"/><circle cx="12" cy="9" r="2"/><circle cx="15.5" cy="7.5" r="1.4"/><circle cx="9.8" cy="13.5" r="1.2"/></svg>',
     blanket: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 12h26v25H11z"/><path d="M11 21h26"/><path d="M19 21v16"/><path d="M27 21v16"/><path d="M15 8h18"/></svg>',
     desk: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="10" rx="2"/><path d="M8 18.5h8M12 14.5v4"/></svg>',
     home: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 10.5 12 4l8.5 6.5"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-5h4v5"/></svg>',
@@ -798,6 +840,7 @@
 
   /* ---------------- 전체 보기 ---------------- */
   var ALL = [
+    PRODUCTS.eyeMask, PRODUCTS.soapDispenser,
     PRODUCTS.fanHeater, PRODUCTS.seatPad, PRODUCTS.cupWarmer, PRODUCTS.humidifier,
     PRODUCTS.heatingPad, PRODUCTS.kneeBlanket, PRODUCTS.handWarmer, PRODUCTS.hotpack,
     PRODUCTS.lotion, PRODUCTS.debobbler, PRODUCTS.handCleaner, PRODUCTS.heater
