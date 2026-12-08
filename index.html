@@ -292,7 +292,7 @@
     <section class="section" aria-labelledby="allTitle">
       <div class="sec-head">
         <h2 id="allTitle">이번 겨울 추천템 전체 보기</h2>
-        <span>14가지 아이템</span>
+        <span>16가지 아이템</span>
       </div>
       <div class="chips" role="group" aria-label="상황별 필터">
         <button class="chip" type="button" data-cat="all" aria-pressed="true">전체</button>
@@ -613,6 +613,46 @@
       tags: ["무릎 담요", "온열 망토", "홈오피스"],
       url: "https://link.coupang.com/a/jbbT4gSyhU",
       icon: "blanket"
+    },
+    doorSeal: {
+      id: "doorSeal",
+      cat: "cold",
+      tag: "창문 틈새 바람",
+      name: "탐사 홈 5중날 투명 문풍지 6M, 2개",
+      vari: "투명 · 6M · 2개",
+      price: "6,810원",
+      rate: "36% 할인",
+      note: "정가 10,800원 → 6,810원. 로켓배송. 창문 틈새로 새는 찬 바람을 막아 난방비를 아끼는 겨울 필수템이에요.",
+      reviews: "상품평 10,621개",
+      stars: false,
+      pros: [
+        "5중날 구조라 창문 틈새에 붙이면 찬 바람이 덜 스며들어요",
+        "투명 재질이라 창틀에 붙여도 눈에 띄지 않아요",
+        "6M 2개입 — 창문 두세 곳을 한 번에 막을 수 있어요"
+      ],
+      tags: ["문풍지", "창문 단열", "난방비 절약"],
+      url: "https://link.coupang.com/a/ji826n5nsO",
+      icon: "seal"
+    },
+    footBath: {
+      id: "footBath",
+      cat: "warm",
+      tag: "발 시릴 때 홈케어",
+      name: "코멧 접이식 덮개 족욕통, 1개, 그레이",
+      vari: "그레이 · 접이식 · 보온 덮개",
+      price: "6,410원",
+      rate: "57% 할인",
+      note: "정가 15,000원 → 6,410원. 로켓배송. 접이식이라 안 쓸 땐 납작하게 접어 보관할 수 있어요.",
+      reviews: "상품평 1,295개",
+      stars: false,
+      pros: [
+        "덮개가 있어 물이 천천히 식어 — 겨울 저녁에 오래 담그기 좋아요",
+        "바닥 지압 돌기가 있어 발바닥을 문지르며 쓸 수 있어요",
+        "접이식이라 좁은 원룸에서도 보관 자리가 적게 들어요"
+      ],
+      tags: ["족욕", "발 시림", "겨울 홈케어"],
+      url: "https://link.coupang.com/a/jjur2yzXiu",
+      icon: "footbath"
     }
   };
 
@@ -638,6 +678,8 @@
       { label: "어깨·허리가 뻐근하고 시려요", key: "warm", picks: ["heatingPad"] },
       { label: "샤워 후 피부가 당기고 각질이 일어요", key: "skin", picks: ["lotion"] },
       { label: "자고 일어나면 목이 칼칼해요", key: "dry", picks: ["humidifier"] },
+      { label: "창문 틈으로 찬 바람이 스며들어요", key: "seal", picks: ["doorSeal"] },
+      { label: "발이 시리고 저려요", key: "feet", picks: ["footBath"] },
       { label: "이불·소파 먼지가 신경 쓰여요", key: "clean", picks: ["handCleaner"] }
     ],
     outside: [
@@ -666,6 +708,8 @@
     handwarmer: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="24" cy="27" rx="11" ry="12"/><path d="M20 21c0-2.5 2-2.5 2-5M26 21c0-2.5 2-2.5 2-5"/><path d="M24 30c-1.4 1.7-2.2 2.8-2.2 3.9a2.2 2.2 0 0 0 4.4 0c0-1.1-.8-2.2-2.2-3.9z"/></svg>',
     eyeMask: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="10" y="16" width="28" height="16" rx="7"/><path d="M10 24H4"/><path d="M38 24h6"/><path d="M17 23c1.6-1.6 3.8-1.6 5.4 0"/><path d="M25.6 23c1.6-1.6 3.8-1.6 5.4 0"/></svg>',
     dispenser: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="15" y="20" width="18" height="22" rx="5"/><rect x="20" y="14" width="6" height="6" rx="1.6"/><path d="M26 16h7"/><path d="M18 28h12"/><path d="M18 34h12"/><circle cx="12" cy="9" r="2"/><circle cx="15.5" cy="7.5" r="1.4"/><circle cx="9.8" cy="13.5" r="1.2"/></svg>',
+    seal: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="13" y="10" width="25" height="28" rx="3"/><path d="M25.5 10v28M13 24h25"/><path d="M6.5 9v30" stroke-width="4"/><path d="M10.5 15h2M10.5 24h2M10.5 33h2"/></svg>',
+    footbath: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 23h30l-3.6 12.6A4 4 0 0 1 31.6 39H16.4a4 4 0 0 1-3.8-2.4z"/><path d="M14 23v-3h20v3"/><path d="M20 15h8"/><path d="M20 10c0-2 2.4-2.4 2.4-4.4"/><path d="M26 10c0-2 2.4-2.4 2.4-4.4"/><path d="M13.5 30h21"/></svg>',
     blanket: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 12h26v25H11z"/><path d="M11 21h26"/><path d="M19 21v16"/><path d="M27 21v16"/><path d="M15 8h18"/></svg>',
     desk: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="10" rx="2"/><path d="M8 18.5h8M12 14.5v4"/></svg>',
     home: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 10.5 12 4l8.5 6.5"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-5h4v5"/></svg>',
@@ -843,7 +887,8 @@
     PRODUCTS.eyeMask, PRODUCTS.soapDispenser,
     PRODUCTS.fanHeater, PRODUCTS.seatPad, PRODUCTS.cupWarmer, PRODUCTS.humidifier,
     PRODUCTS.heatingPad, PRODUCTS.kneeBlanket, PRODUCTS.handWarmer, PRODUCTS.hotpack,
-    PRODUCTS.lotion, PRODUCTS.debobbler, PRODUCTS.handCleaner, PRODUCTS.heater
+    PRODUCTS.lotion, PRODUCTS.debobbler, PRODUCTS.handCleaner, PRODUCTS.heater,
+    PRODUCTS.doorSeal, PRODUCTS.footBath
   ];
 
   function renderGrid(cat) {
