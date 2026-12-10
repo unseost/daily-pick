@@ -295,7 +295,7 @@
     <section class="section" aria-labelledby="allTitle">
       <div class="sec-head">
         <h2 id="allTitle">이번 겨울 추천템 전체 보기</h2>
-        <span>17가지 아이템</span>
+        <span>18가지 아이템</span>
       </div>
       <div class="chips" role="group" aria-label="상황별 필터">
         <button class="chip" type="button" data-cat="all" aria-pressed="true">전체</button>
@@ -305,6 +305,7 @@
         <button class="chip" type="button" data-cat="hands" aria-pressed="false">손 시림·외출</button>
         <button class="chip" type="button" data-cat="skin" aria-pressed="false">피부·보습</button>
         <button class="chip" type="button" data-cat="lint" aria-pressed="false">니트·보풀·청소</button>
+        <button class="chip" type="button" data-cat="desk" aria-pressed="false">데스크·전자기기</button>
       </div>
       <div class="grid" id="grid"></div>
     </section>
@@ -684,6 +685,26 @@
       tags: ["유리 티포트", "겨울 홈카페", "차·보온"],
       url: "https://link.coupang.com/a/jkNJeWIVNI",
       icon: "teapot"
+    },
+    charger: {
+      id: "charger",
+      cat: "desk",
+      tag: "책상 위 케이블 정리",
+      name: "로랜텍 울트라 Qi2.2 25W 3IN1 맥세이프 무선충전 스탠드",
+      vari: "화이트 · 3IN1 스탠드",
+      price: "13,820원",
+      rate: "65% 할인",
+      note: "정가 39,800원 → 13,820원. 로켓배송. 휴대폰은 맥세이프로 세워 두고 워치·이어폰까지 한 자리에 올려두는 스탠드형이에요.",
+      reviews: "상품평 600개 가까이",
+      stars: false,
+      pros: [
+        "휴대폰·워치·이어폰을 한 자리에서 충전 — 책상 위 케이블이 세 개에서 하나로 줄어요",
+        "폰이 화면째 서 있어서 알람 확인하거나 영상 틀어두기에도 편해요",
+        "화이트 톤이라 책상·협탁 어디에 놓아도 어수선해 보이지 않아요"
+      ],
+      tags: ["무선충전기", "3in1 충전기", "책상 정리"],
+      url: "https://link.coupang.com/a/jk9bb46Jvo",
+      icon: "charger"
     }
   };
 
@@ -701,7 +722,8 @@
       { label: "앉아 있으면 엉덩이·발밑이 시려요", key: "cold", picks: ["seatPad", "heater"] },
       { label: "커피가 금방 미지근해져요", key: "cup", picks: ["cupWarmer"] },
       { label: "책상이 건조하고 정전기가 튀어요", key: "dry2", picks: ["humidifier"] },
-      { label: "니트·가디건에 보풀이 보여요", key: "lint", picks: ["debobbler"] }
+      { label: "니트·가디건에 보풀이 보여요", key: "lint", picks: ["debobbler"] },
+      { label: "책상 위 충전 케이블이 어수선해요", key: "charge", picks: ["charger"] }
     ],
     home: [
       { label: "방이 좁고 금방 추워져요", key: "cold", picks: ["fanHeater", "heater"] },
@@ -742,6 +764,7 @@
     dispenser: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="15" y="20" width="18" height="22" rx="5"/><rect x="20" y="14" width="6" height="6" rx="1.6"/><path d="M26 16h7"/><path d="M18 28h12"/><path d="M18 34h12"/><circle cx="12" cy="9" r="2"/><circle cx="15.5" cy="7.5" r="1.4"/><circle cx="9.8" cy="13.5" r="1.2"/></svg>',
     seal: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="13" y="10" width="25" height="28" rx="3"/><path d="M25.5 10v28M13 24h25"/><path d="M6.5 9v30" stroke-width="4"/><path d="M10.5 15h2M10.5 24h2M10.5 33h2"/></svg>',
     teapot: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22h18l-1.9 12.4A4 4 0 0 1 27.2 38h-6.4a4 4 0 0 1-3.9-3.6z"/><path d="M13 22h22"/><path d="M19 22c0-3.2 2.2-5.6 5-5.6s5 2.4 5 5.6"/><circle cx="24" cy="13.6" r="1.8"/><path d="M33 25.5l7-3.5v8.5l-6.4 2.2"/><path d="M15 25.5h-4a4.6 4.6 0 0 0 0 9.2h4"/></svg>',
+    charger: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 40h26"/><path d="M22 40v-7"/><rect x="26" y="7" width="13" height="19" rx="3"/><circle cx="32.5" cy="16.5" r="3.4"/><circle cx="16" cy="33" r="4.2"/><path d="M16 28.8v-1.4"/></svg>',
     footbath: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 23h30l-3.6 12.6A4 4 0 0 1 31.6 39H16.4a4 4 0 0 1-3.8-2.4z"/><path d="M14 23v-3h20v3"/><path d="M20 15h8"/><path d="M20 10c0-2 2.4-2.4 2.4-4.4"/><path d="M26 10c0-2 2.4-2.4 2.4-4.4"/><path d="M13.5 30h21"/></svg>',
     blanket: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 12h26v25H11z"/><path d="M11 21h26"/><path d="M19 21v16"/><path d="M27 21v16"/><path d="M15 8h18"/></svg>',
     desk: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="10" rx="2"/><path d="M8 18.5h8M12 14.5v4"/></svg>',
@@ -921,7 +944,7 @@
     PRODUCTS.fanHeater, PRODUCTS.seatPad, PRODUCTS.cupWarmer, PRODUCTS.humidifier,
     PRODUCTS.heatingPad, PRODUCTS.kneeBlanket, PRODUCTS.handWarmer, PRODUCTS.hotpack,
     PRODUCTS.lotion, PRODUCTS.debobbler, PRODUCTS.handCleaner, PRODUCTS.heater,
-    PRODUCTS.doorSeal, PRODUCTS.footBath, PRODUCTS.teapot
+    PRODUCTS.doorSeal, PRODUCTS.footBath, PRODUCTS.teapot, PRODUCTS.charger
   ];
 
   function renderGrid(cat) {
